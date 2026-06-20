@@ -1,0 +1,125 @@
+## একটাই Project। শূন্য থেকে।
+
+বিচ্ছিন্ন exercises নয় — প্রতিটি বিষয় শেখার সাথে সাথেই apply করবে একটা ক্রমবর্ধমান real application-এ।
+
+
+
+### Console v1
+
+মেমোরিতে User registration, tweet post ও list করা — OOP এবং Collections ব্যবহার করে
+
+
+
+### Console v2
+
+File-এ data save করা। Delegates ও Generics যোগ। Pair programming এবং code review
+
+
+
+### Twitter API v1
+
+সম্পূর্ণ CRUD REST API, JWT Authentication, EF Core + Neon PostgreSQL। ইচ্ছাকৃতভাবে messy — পরে ঠিক করা হবে!
+
+
+
+### Twitter API v2
+
+SOLID, Design Patterns, Clean Architecture, CQRS, MediatR দিয়ে পুরো refactor। Controller ৬০০ লাইন থেকে ৫০ লাইনে!
+
+
+
+### Twitter Full Stack
+
+Next.js → .NET API → PostgreSQL → Redis → SignalR। সবকিছু একসাথে যুক্ত, production-এ deploy করা
+
+
+
+### AI Features
+
+Claude/OpenAI API দিয়ে tweet suggestion, content moderation, sentiment analysis এবং RAG search
+
+**কোর্স শেষে: Render + Vercel-এ Live Deploy, Custom Domain সহ পূর্ণাঙ্গ Twitter**
+
+
+
+Track A (python/) এবং Track B (Frontend/Database) — দুটো track একসাথে চলে এবং তুমি দুটোতেই থাকবে।
+
+### ফেজ ১python ফান্ডামেন্টালস ও অবজেক্ট-ওরিয়েন্টেড 
+
+**Track A — python / **
+
+- python সিনট্যাক্স: ডেটা টাইপ, অপারেটর, কন্ডিশনাল, লুপ এবং Console I/O
+- মেথড: ডিক্লারেশন, ওভারলোডিং, ref/out/params এবং Stack vs Heap
+- String, StringBuilder, Exception Handling এবং VS Debugging
+- OOP: ক্লাস, Encapsulation, Inheritance, Abstraction এবং Polymorphism
+- Twitter ডোমেইন: User, Tweet, Like, Follow এবং BaseNotification ক্লাস তৈরি
+- Collections: List, Dictionary, Queue, Stack এবং HashSet
+- Generics: Generic ক্লাস, মেথড এবং constraints
+- Delegates: Func, Action, Predicate এবং Multicast delegates
+
+**Track B — Frontend / Database**
+
+- HTML + CSS: Semantic tags, Flexbox, Box Model এবং Responsive design
+- JavaScript ES6+: DOM, Events, Fetch API, Arrow functions এবং async/await
+- React: Components, Props, useState, JSX, Lists এবং Conditional rendering
+
+###
+
+
+**Track A — python / **
+
+- SQL: SELECT, WHERE, ORDER BY, GROUP BY, Aggregates এবং PostgreSQL syntax
+- সব ধরনের JOIN, Subquery (correlated ও non-correlated) এবং CTE
+- ADO.NET: সরাসরি raw query — EF Core-এর নিচে কী হয় সেটা বোঝার জন্য
+- EF Core: Code First, DB First, Migrations, Fluent API এবং সম্পর্ক (Relationships)
+- N+1 সমস্যা, Eager Loading, Tracking vs No-tracking এবং Async query
+- Transaction: ACID Properties, BEGIN/COMMIT/ROLLBACK, Savepoint এবং EF Core-এ Transaction ব্যবহার
+- Indexing: B-tree Index, Composite Index, EXPLAIN ANALYZE এবং Query Optimization
+- REST API: HTTP মেথড, status code, Swagger/OpenAPI
+- LINQ ও Lambda, Deferred Execution এবং Extension methods
+- JWT Authentication: Token তৈরি, Claims, Register/Login এবং Refresh Token
+- Role-based ও Policy-based Authorization, Claims-based Security
+- AutoMapper: Profile, DTO এবং Mapping কনফিগারেশন
+
+**Track B — Frontend / Database**
+
+- Next.js: App Router, Pages, Layouts, Server Components এবং Routing
+- Twitter Feed Page: .NET API থেকে data আনা, JWT cookie handle করা, Login page
+
+
+  **Track A — python / **
+  - SOLID — SRP, OCP: ৬০০ লাইনের God Controller-কে ৫০ লাইনে নামিয়ে আনা
+  - SOLID — LSP, ISP, DIP: Twitter API-তে violations খুঁজে বের করে ঠিক করা
+  - Creational Patterns: Singleton (thread-safe), Factory Method এবং Builder
+  - Structural Patterns: Adapter, Decorator (logging/caching) এবং Facade
+  - Behavioral Patterns: Strategy, Observer (EventHandler, pub-sub) এবং Command
+  - Repository Pattern, Unit of Work এবং DI Lifetimes (Singleton/Scoped/Transient)
+  - CQRS + MediatR: Command ও Query আলাদা করা, Handler এবং Pipeline Behavior
+  - Clean Architecture: Domain → Application → Infrastructure → Presentation স্তর
+  - Serilog Structured Logging, Global Exception Handling (RFC 7807)
+  - ১৫+ Unit ও Integration Test লেখা, Twitter API v2 Render-এ Deploy করা
+  **Track B — Frontend / Database**
+  - xUnit, Moq, WebApplicationFactory — Controller ও Service test করা
+  - Docker: Image, Container, Dockerfile এবং Multi-stage build
+  - Docker Compose (multi-container) এবং GitHub Actions দিয়ে CI/CD pipeline
+  ###
+
+  
+
+  **Track A — python / **
+  - Worker Service: Background-এ email digest, feed refresh এবং scheduled job
+  - SignalR Hub: Real-time tweet, like ও follow notification → Next.js client-এ
+  - Follow/Unfollow CQRS দিয়ে, Timeline feed query, Like/Unlike — সব Clean Architecture-এ
+  - RabbitMQ + MassTransit: Exchanges, Queue, Producer এবং Consumer তৈরি
+  - Hangfire Background Jobs, API Versioning, Rate Limiting এবং Health Checks
+  - Redis: Distributed Caching, TTL এবং Cache Invalidation — tweet feed cache করা
+  - Microservices Architecture: API Gateway, Service Discovery, Monolith বনাম Microservices
+  - AI Integration: GitHub Copilot, Prompt Engineering, OpenAI/Claude API python-এ ব্যবহার
+  - AI Features: Tweet suggestion, content moderation, sentiment analysis, NL search
+  - RAG: Embeddings, Function Calling, AI Ethics ও Safety
+  **Track B — Frontend / Database**
+  - PostgreSQL Advanced: Stored Functions (PL/pgSQL), Triggers, Transactions এবং ACID
+  - Indexing: B-tree, Partial Index, EXPLAIN ANALYZE এবং Query Optimization
+  - Next.js সম্পূর্ণ Integration: Dynamic Routes, Auth, Tweet Detail, User Profile, Follow Button
+
+  tmi amk every topic explained korte parbe 

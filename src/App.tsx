@@ -14,13 +14,13 @@ interface ProjectLinks {
 }
 
 const DEFAULT_LINKS: Record<string, ProjectLinks> = {
-  epicnz: { liveUrl: 'https://epicnz-web.vercel.app/', githubUrl: 'https://github.com/Roman001-ai/epicnz-web' },
-  benchmark: { liveUrl: 'https://benchmark-font-end.vercel.app/', githubUrl: 'https://github.com/Roman001-ai/benchMark-fontend' },
-  trucking: { liveUrl: 'https://trucking-fontend.vercel.app/', githubUrl: 'https://github.com/Roman001-ai/trucking-fontend' },
-  wallet: { liveUrl: 'https://iar-wallet-font-end.vercel.app/', githubUrl: 'https://github.com/Roman001-ai/iar-wallet-font-end' },
-  bookverse: { liveUrl: 'https://library-management-fontend.vercel.app/', githubUrl: 'https://github.com/Roman001-ai/library-management-fontend' },
-  healthsync: { liveUrl: 'https://sportsgear-19a96.web.app/', githubUrl: 'https://github.com/Roman001-ai/sportsgear-19a96.web.app' },
-  yeppads: { liveUrl: 'https://yeppads.com/', githubUrl: 'https://github.com/Roman001-ai/yeppads' },  
+  epicnz: { liveUrl: '', githubUrl: '' },
+  benchmark: { liveUrl: '', githubUrl: '' },
+  trucking: { liveUrl: '', githubUrl: '' },
+  wallet: { liveUrl: '', githubUrl: '' },
+  bookverse: { liveUrl: '', githubUrl: '' },
+  healthsync: { liveUrl: '', githubUrl: '' },
+  yeppads: { liveUrl: '', githubUrl: '' },  
 };
 
 function App() {
@@ -34,6 +34,7 @@ function App() {
       if (stored) {
         const parsed = JSON.parse(stored);
         // Merge with defaults to ensure all keys exist
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setProjectLinks({
           ...DEFAULT_LINKS,
           ...parsed,
@@ -69,7 +70,7 @@ function App() {
         <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-center gap-6">
           
           <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded bg-gradient-to-tr from-purple-600 to-cyan-500 flex items-center justify-center">
+            <div className="w-6 h-6 rounded bg-linear-to-tr from-purple-600 to-cyan-500 flex items-center justify-center">
               <Terminal className="w-3.5 h-3.5 text-white" />
             </div>
             <span className="font-heading font-bold text-sm tracking-tight text-white">
