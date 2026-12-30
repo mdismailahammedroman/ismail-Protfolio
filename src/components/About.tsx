@@ -120,8 +120,8 @@ export const About: React.FC = () => {
       "jobTitle": "Full-Stack Web Developer",
       "worksFor": {
         "@type": "Organization",
-        "name": "Betopia",
-        "position": "Junior Backend Developer"
+        "name": "GenAILabs",
+        "position": "Full Stack Engineer"
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -276,8 +276,8 @@ export const About: React.FC = () => {
                   transition={{ delay: 0.2 }}
                 >
                   I'm a <span className="text-purple-400 font-semibold">Full-Stack Web Developer</span> with a Bachelor's degree in 
-                  Computer Science & Engineering, currently working as a <span className="text-cyan-400 font-semibold">Junior Backend Developer at Betopia</span> 
-                  (Sept 2025 - Present). My passion lies in creating efficient, secure backend services and responsive, 
+                  Computer Science & Engineering, currently working as a <span className="text-cyan-400 font-semibold">Full Stack Engineer at GenAILabs</span> 
+                  (August 2026 - Present). My passion lies in creating efficient, secure backend services and responsive, 
                   accessible frontend interfaces that users love.
                 </motion.p>
                 
@@ -344,8 +344,21 @@ export const About: React.FC = () => {
                     <Briefcase className="w-9 h-9 text-pink-400 shrink-0" />
                     <div>
                       <div className="text-xs text-gray-400 uppercase font-bold tracking-wider">Current Role</div>
+                      <div className="text-sm font-semibold text-white">Full Stack Engineer</div>
+                      <div className="text-xs text-gray-500">GenAILabs · August 2026 - Present</div>
+                    </div>
+                  </motion.div>
+
+                  <motion.div
+                    variants={cardVariants}
+                    whileHover={{ scale: 1.02, x: 5 }}
+                    className="flex items-center gap-3 p-3.5 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl hover:border-cyan-500/30 transition-all duration-300"
+                  >
+                    <Briefcase className="w-9 h-9 text-cyan-400 shrink-0" />
+                    <div>
+                      <div className="text-xs text-gray-400 uppercase font-bold tracking-wider">Previous Role</div>
                       <div className="text-sm font-semibold text-white">Junior Backend Dev</div>
-                      <div className="text-xs text-gray-500">Betopia · Sept 2025 - Present</div>
+                      <div className="text-xs text-gray-500">Betopia · Sept 2025 - May 2026</div>
                     </div>
                   </motion.div>
 
